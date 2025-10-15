@@ -1,0 +1,12 @@
+{
+  "overview": "This PR introduces a user search endpoint and refactors DB access for consistency.",
+  "sections": [
+    {"title": "Security", "items": ["Use prepared statements for DB queries."]},
+    {"title": "Performance", "items": ["Add index on users.name for LIKE queries."]},
+    {"title": "Style/Consistency", "items": ["Prefer early returns in controllers."]}
+  ],
+  "appendix": {
+    "tool_versions": {"semgrep": "1.65.0", "phpcs": "3.7.2"}
+  }
+}
+

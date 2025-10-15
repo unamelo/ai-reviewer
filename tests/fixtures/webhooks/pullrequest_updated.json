@@ -1,0 +1,9 @@
+{
+  "eventKey": "pullrequest:updated",
+  "repository": {"full_name": "team/repo"},
+  "pullrequest": {
+    "id": 123,
+    "source": {"commit": {"hash": "abcdef123456"}}
+  }
+}
+

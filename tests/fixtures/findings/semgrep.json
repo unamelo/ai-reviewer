@@ -1,0 +1,12 @@
+{
+  "results": [
+    {
+      "check_id": "php.lang.security.injection",
+      "path": "src/Controller/UserController.php",
+      "start": {"line": 42},
+      "end": {"line": 42},
+      "extra": {"severity": "HIGH", "message": "Possible SQL injection"}
+    }
+  ]
+}
+

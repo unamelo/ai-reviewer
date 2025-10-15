@@ -1,0 +1,7 @@
+{
+  "file": "src/Controller/UserController.php",
+  "line": 42,
+  "body": "Consider parameterized queries to prevent SQL injection (e.g., PDO prepared statements).",
+  "suggested_patch": "--- a/src/Controller/UserController.php\n+++ b/src/Controller/UserController.php\n@@ -40,3 +40,7 @@\n-$stmt = $db->query(\"SELECT * FROM users WHERE name = '$name'\");\n+// Use prepared statements\n+$stmt = $db->prepare(\"SELECT * FROM users WHERE name = :name\");\n+$stmt->bindParam(':name', $name, PDO::PARAM_STR);\n+$stmt->execute();\n"
+}
+

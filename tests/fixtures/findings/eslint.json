@@ -1,0 +1,22 @@
+[
+  {
+    "filePath": "assets/js/app.js",
+    "messages": [
+      {
+        "ruleId": "no-unused-vars",
+        "severity": 2,
+        "message": "'helper' is assigned a value but never used.",
+        "line": 10,
+        "endLine": 10
+      },
+      {
+        "ruleId": "no-undef",
+        "severity": 1,
+        "message": "'jquery' is not defined.",
+        "line": 3,
+        "endLine": 3
+      }
+    ]
+  }
+]
+

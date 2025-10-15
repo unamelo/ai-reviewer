@@ -1,0 +1,15 @@
+{
+  "key_changes": [
+    "Add user search endpoint",
+    "Refactor DB access layer"
+  ],
+  "top_risks": [
+    {"title": "SQL injection risk", "why_it_matters": "User input reaches raw query", "severity": "high"}
+  ],
+  "quick_wins": [
+    "Extract DSN to config",
+    "Add input validation for search"
+  ],
+  "meta": {"files": 6, "changed_loc": 212}
+}
+

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "F-0001",
+    "rule_id": "semgrep:php.sql.injection",
+    "severity": "high",
+    "confidence": 0.9,
+    "file": "src/Controller/UserController.php",
+    "start": 42,
+    "end": 42,
+    "message": "Possible SQL injection: unsanitized input used in query",
+    "evidence": "$db->query(\"SELECT * FROM users WHERE name = '$name'\");"
+  },
+  {
+    "id": "F-0002",
+    "rule_id": "eslint:no-unused-vars",
+    "severity": "low",
+    "confidence": 0.8,
+    "file": "assets/js/app.js",
+    "start": 12,
+    "end": 12,
+    "message": "'helper' is assigned a value but never used.",
+    "evidence": "const helper = () => {};"
+  }
+]
+

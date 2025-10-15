@@ -1,0 +1,26 @@
+{
+  "totals": {"errors": 1, "warnings": 1},
+  "files": {
+    "src/Controller/UserController.php": {
+      "errors": 1,
+      "warnings": 1,
+      "messages": [
+        {
+          "message": "Line exceeds 120 characters",
+          "source": "Generic.Files.LineLength.TooLong",
+          "severity": 5,
+          "type": "WARNING",
+          "line": 30
+        },
+        {
+          "message": "Use of discouraged function mysql_query()",
+          "source": "Generic.PHP.ForbiddenFunctions",
+          "severity": 10,
+          "type": "ERROR",
+          "line": 42
+        }
+      ]
+    }
+  }
+}
+
